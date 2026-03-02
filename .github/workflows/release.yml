@@ -82,7 +82,7 @@ jobs:
           fi
 
       - name: Upload universal binary
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: bindings-darwin-universal
           path: artifacts/win-automation.darwin-universal.node
